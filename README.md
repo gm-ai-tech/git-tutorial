@@ -5,6 +5,7 @@
 | 你想做什麼 | 閱讀 |
 | --- | --- |
 | 設定 Git、建立分支、提交、拉取、推送 | [日常 Git 操作](docs/git.md) |
+| 看懂分支怎麼移動、比較 Git 與 SVN | [Git 分支流程圖與 SVN 比較](docs/branches.md) |
 | 開 PR、審查、合併、管理 Issue、查看 GitHub Actions | [GitHub 與 GitHub CLI](docs/github.md) |
 | 解衝突、撤銷錯誤、找回提交、診斷推送失敗 | [疑難排解與進階操作](docs/troubleshooting.md) |
 | 查看本指南的更新 | [變更紀錄](CHANGELOG.md) |

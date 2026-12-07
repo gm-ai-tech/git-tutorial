@@ -43,6 +43,8 @@ git branch -vv
 
 ## 分支與遠端同步
 
+想先了解分支指向什麼，以及提交和合併時分支如何移動，可參考 [Git 分支流程圖與 SVN 比較](branches.md)。
+
 ```sh
 git switch main
 git pull --ff-only
