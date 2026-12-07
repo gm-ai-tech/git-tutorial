@@ -1,0 +1,17 @@
+# 本機環境與憑證設定
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# 編輯器與作業系統
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+
+# 暫存與日誌
+*.tmp
+*.log
